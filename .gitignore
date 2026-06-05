@@ -1,0 +1,11 @@
+*.o
+*.so
+*.dylib
+*.bc
+# generated from query_scan.l by flex
+/query_scan.c
+.deps/
+results/
+tmp_check/
+regression.diffs
+regression.out
